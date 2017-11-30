@@ -38,6 +38,7 @@ If we do ```myState.getState()``` the following output is shown. In this case we
             absolute: true 
         }
     },
-    visible: true 
+    visible: true, 
+    focus: null
 }
 ```
