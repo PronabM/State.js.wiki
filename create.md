@@ -24,3 +24,20 @@ If we do ```myState.getState()``` the following output is shown
     visible: true 
 }
 ```
+The same function can be called with only one parameter, just by passing the new state properties. In this case it appends the property in the base.
+```js
+myState.create({ focus: null });
+```
+If we do ```myState.getState()``` the following output is shown. In this case we are adding all the properties to the base of the observable i.e. ```core```.
+```js
+{
+    range: {
+        start: 1, 
+        end: 5, 
+        type: {
+            absolute: true 
+        }
+    },
+    visible: true 
+}
+```
