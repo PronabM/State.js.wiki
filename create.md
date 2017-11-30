@@ -6,13 +6,13 @@ Appends property in the existing state (mutates the original state). The is call
 ## Implementation
 If two parameters are passed the the first parameter is split with "." (dot) and traversed in a sequence, and the property is added to the required position with the given value.
 
-```
+```javascript
 myState.create('range.type',    {
     absolute: true
 });
 ```
 If we do ```myState.getState()``` the following output is shown
-```
+```javascript
 {
     range: {
         start: 1, 
