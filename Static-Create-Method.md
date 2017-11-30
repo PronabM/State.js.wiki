@@ -4,7 +4,7 @@ Takes a simple JavaScript Object and make it observable. This returns the new ob
 
 ```State.create()``` uses the Static create function that takes the object description as function argument and creates an observable object which is defined later.
  
-```
+```javascript
 let myState = State.create({ 
     range: {
         start: 1,
@@ -14,7 +14,7 @@ let myState = State.create({
 });
 ```
 This is the definition of the proposed observable object that contains the member functions and the object description is stored in the ```core```.  
-```
+```javascript
 > myState;
 {
 core:{range: {…}, visible: true}
