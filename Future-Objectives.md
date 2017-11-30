@@ -9,8 +9,9 @@
 2. Add property (Example 'range.start') to onList dictionary.
 3. Wait for prop (setter method).
 4. If not locked then execute the handle on onList.
-5. If locked update the core and leave the core unchanged.
+5. If locked update the core and leave the core2 unchanged.
 6. When unlocked execute the handle.
-7. Make core2 = core1.
+7. Make core2 = core.
 8. Go to (1).   
-``` 
+```
+* Apply Same Algo for next() method. 
