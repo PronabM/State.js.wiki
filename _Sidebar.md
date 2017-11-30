@@ -1,0 +1,7 @@
+* [ Introduction ](https://github.com/PronabM/State.js/wiki)
+* [ Static Create Method ](https://github.com/PronabM/State.js/wiki/Static-Create-Method)
+* [ getState() Method ](https://github.com/PronabM/State.js/wiki/getState)
+* [ Non-static Create Method ](https://github.com/PronabM/State.js/wiki/create)
+* [ Prop Method ](https://github.com/PronabM/State.js/wiki/prop)
+* [ On and Next Methods ](https://github.com/PronabM/State.js/wiki/on)
+* [ Future Objectives ](https://github.com/PronabM/State.js/wiki/Future-Objectives)
